@@ -1,0 +1,1 @@
+var e=[`N`,`R`,`SR`,`SSR`,`UR`];function t(t){return e.indexOf(t)}export{t as n,e as t};

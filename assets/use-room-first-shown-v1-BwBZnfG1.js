@@ -1,0 +1,1 @@
+import{t as e}from"./react-HMEfVy18.js";import{t}from"./use-focus-trap-DGLsJVWN.js";var n=e();function r(e,r){let i=(0,n.useContext)(t),[a,o]=(0,n.useState)(()=>!e||i||r===!0);return!a&&(r===void 0?i:r)&&o(!0),a}export{r as t};

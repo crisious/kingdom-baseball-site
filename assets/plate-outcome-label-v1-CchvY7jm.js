@@ -1,0 +1,1 @@
+function e(e){switch(e){case`strikeout`:return`삼진`;case`walk`:return`볼넷`;case`hbp`:return`몸에 맞는 공`;case`single`:return`안타`;case`double`:return`2루타`;case`triple`:return`3루타`;case`homerun`:return`홈런`;case`groundout`:return`땅볼 아웃`;case`flyout`:return`뜬공 아웃`;default:return e}}export{e as t};

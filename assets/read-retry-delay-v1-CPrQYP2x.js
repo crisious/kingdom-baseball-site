@@ -1,0 +1,1 @@
+var e=3e4,t=36e5,n=6e4,r=2e3;function i(n,r,i){let{status:a,retryAfterMs:o}=n??{};return typeof a==`number`&&a<500&&a!==408&&a!==429?null:typeof o==`number`?Math.min(a===429?t:6e4,Math.max(1e3,o)):Math.min(e,r*2**Math.min(i,6))}export{i as a,n as i,e as n,r,t};

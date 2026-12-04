@@ -1,0 +1,1 @@
+function e(e){let t=e.charCodeAt(e.length-1)-44032;return t>=0&&t<=11171?t%28:0}function t(t,n){let r=e(t);return t+n.split(`/`)[r&&!(n===`으로/로`&&r===8)?0:1]}export{t};

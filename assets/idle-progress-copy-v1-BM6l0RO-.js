@@ -1,0 +1,1 @@
+var e=`KN-I1-SERIES-UNFIELDABLE-01`;function t(e){return`${e}/5경기 진행 중`}function n(e){return`다음 경기까지 약 ${Math.max(1,Math.ceil(e/60))}분`}function r(e){return e.phase===`RECOVERY`||e.completedSeriesCount<1?null:`/idle/series/${e.completedSeriesCount-1}`}function i(e,t){return t&&e?.phase===`NOT_STARTED`&&e.pendingMatchCount>=5}export{r as a,i,n,t as r,e as t};

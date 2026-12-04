@@ -1,0 +1,1 @@
+import{T as e,h as t,y as n}from"./index-C1m2oo1n.js";import{a as r,r as i}from"./read-retry-delay-v1-CPrQYP2x.js";var a=`서버와 연결이 잠시 끊겼습니다. 자동으로 다시 확인합니다.`,o=t;function s(t,a=0){if(!n(t))return null;let o=typeof t==`object`&&t?t.status:void 0;return r({status:typeof o==`number`?o:void 0,retryAfterMs:e(t)},i,a)}export{o as n,s as r,a as t};

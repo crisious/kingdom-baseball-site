@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "concept": "season team emblems — original badges generated locally with MOSS-Image SFT (2026-10-28)",
+  "size": "256x256",
+  "compression": "WebP quality 90 (lossy colour, lossless alpha)",
+  "model": {
+    "unet": "moss_image_sft_int8_convrot.safetensors",
+    "clip": "qwen3.5_9b_int8_convrot.safetensors",
+    "vae": "flux2-vae_small.safetensors"
+  },
+  "sampling": {
+    "sampler": "er_sde",
+    "scheduler": "simple",
+    "steps": 25,
+    "cfg": 2.5
+  },
+  "latent": 1024,
+  "files": [
+    {
+      "path": "player-club.webp",
+      "teamId": "player-club",
+      "bytes": 15596,
+      "sha256": "a38132559af6740c13c6f9769ee46da128bf0fb3f0a52915b86cb88667d2b13a",
+      "seed": 2002,
+      "promptSha256": "a36dff4c180a19dc887de18f38d7b55d83be6ae5db8639f16813e12d68479371",
+      "sourceSha256": "0e43f48b5ee4853b3abcab837afa740b073eb720593b127c2563b09546292ed1",
+      "fit": {
+        "rms": 2.16,
+        "max": 3.97,
+        "reach": 365.9,
+        "coverage": 0.984
+      }
+    },
+    {
+      "path": "npc-wei-tigers.webp",
+      "teamId": "npc-wei-tigers",
+      "bytes": 22276,
+      "sha256": "2780fe00c5bc774de21255416ce29717a07865c7b0b304231a2235ce2a21ab8c",
+      "seed": 2001,
+      "promptSha256": "9d1137b40e59c399b13c7fce30895c0500dbd35f7ec680ed327114f4788c1e68",
+      "sourceSha256": "c6c4278b58b259e80edc57893151273affd237c3ab254574926b662a798b4793",
+      "fit": {
+        "rms": 1.43,
+        "max": 3.12,
+        "reach": 424.6,
+        "coverage": 0.988
+      }
+    },
+    {
+      "path": "npc-shu-dragons.webp",
+      "teamId": "npc-shu-dragons",
+      "bytes": 18188,
+      "sha256": "3fafd456596af1ae669672175e541059ca47af4424973e1bcfde31af7381093f",
+      "seed": 2011,
+      "promptSha256": "739ab084eca78604a783b0ae45045771c38430d0748b85a9c16beec7f0842eea",
+      "sourceSha256": "9b35233cac3e10595ae876735ddd02399588a8d5a751548fa3a45b57f530ae55",
+      "fit": {
+        "rms": 1.62,
+        "max": 3.3,
+        "reach": 489.8,
+        "coverage": 0.987
+      }
+    },
+    {
+      "path": "npc-wu-marines.webp",
+      "teamId": "npc-wu-marines",
+      "bytes": 17710,
+      "sha256": "178e8b84bfb999f253b13be2376100b1312988e81776f040102ed54088ba349f",
+      "seed": 2002,
+      "promptSha256": "3e7bfc280db56317e44b58f4139cd232be2dd756ec1af743f3983c7e8cbb9046",
+      "sourceSha256": "dcef591b2d64292d52490754c66cd055cc257f4c620cc8ca10612db638a2178e",
+      "fit": {
+        "rms": 0.79,
+        "max": 2.02,
+        "reach": 352.4,
+        "coverage": 0.989
+      }
+    },
+    {
+      "path": "npc-qun-riders.webp",
+      "teamId": "npc-qun-riders",
+      "bytes": 21322,
+      "sha256": "6f84c93ed469f8809380bfe98810f6062fc2adbff78112087955e5fb3e089051",
+      "seed": 2004,
+      "promptSha256": "b473146ba2570eee44546e3747f7ebb563ec1a47dfbfa6658a3f49aba9ba9bf7",
+      "sourceSha256": "9ba8e6de5206ed08eeb67e48de5ca7ebf55cba941ed4c013aa917e48192d9795",
+      "fit": {
+        "rms": 4.17,
+        "max": 7.05,
+        "reach": 322.1,
+        "coverage": 0.962
+      }
+    },
+    {
+      "path": "npc-jingzhou-phoenix.webp",
+      "teamId": "npc-jingzhou-phoenix",
+      "bytes": 23858,
+      "sha256": "1ea506d32f4aca1f49562be09f964584b8950589878ad23012112baf68814790",
+      "seed": 2004,
+      "promptSha256": "9b981a0ed1bb564b274226fb01f2b75bd49c40b8024807f7bd5582572e50472e",
+      "sourceSha256": "39a2fc2fc988d5638a883fcabd9492befd3ddeb9ade015f09f8643f2f8ff5c15",
+      "fit": {
+        "rms": 1.24,
+        "max": 2.71,
+        "reach": 327,
+        "coverage": 0.988
+      }
+    },
+    {
+      "path": "npc-hanzhong-shields.webp",
+      "teamId": "npc-hanzhong-shields",
+      "bytes": 15776,
+      "sha256": "39c70e35b7735a18c79d27bf454bd048223e30c8f36a11cc54c6d770d6dbd0ad",
+      "seed": 2003,
+      "promptSha256": "52880dd4c95126f8fe2b74d53cd794cb275a199f30c80797bbc49467ce3dc149",
+      "sourceSha256": "0efdf05305566e851a57ee8fa3421324187ef6431ff73fd2d70b3d4e7629b2d2",
+      "fit": {
+        "rms": 1.92,
+        "max": 3.6,
+        "reach": 452.7,
+        "coverage": 0.985
+      }
+    },
+    {
+      "path": "npc-hebei-halberds.webp",
+      "teamId": "npc-hebei-halberds",
+      "bytes": 16740,
+      "sha256": "1ae3927be5d27ef942f0b0943fa6812fb9d6033da9fa60c03f1184b946005304",
+      "seed": 2003,
+      "promptSha256": "7aef8c02e442f38ab3ce70bb4d6e6536b384b8e3caf2d71762ae4562e70434f9",
+      "sourceSha256": "91464ac05c43d84a86ad862945b7fe253d62e80459da11b365ed613494fa5b27",
+      "fit": {
+        "rms": 2.01,
+        "max": 4.79,
+        "reach": 455.2,
+        "coverage": 0.979
+      }
+    },
+    {
+      "path": "npc-xiliang-wolves.webp",
+      "teamId": "npc-xiliang-wolves",
+      "bytes": 21102,
+      "sha256": "abd34adc80d4f088623f50d390a1e0c0a2ad6cb8759e482b86deb1537a242bf6",
+      "seed": 2004,
+      "promptSha256": "80225ca91aa11046c66a482ace555ddb8eebd1fd40a1de11ff3a498aae305273",
+      "sourceSha256": "c81278603a66850b8c2e3afd2790c7e5b2d3a7085dd02aeab2ef1802c57ed657",
+      "fit": {
+        "rms": 4.49,
+        "max": 7.38,
+        "reach": 362.5,
+        "coverage": 0.966
+      }
+    },
+    {
+      "path": "npc-central-command.webp",
+      "teamId": "npc-central-command",
+      "bytes": 17172,
+      "sha256": "0f94b096af85b7ad2c807d2b799031c5d6b1df6b607f85c451bff13dce8ad398",
+      "seed": 2004,
+      "promptSha256": "11c9811770b44e50d47343ec05cbffafb70f073bc8446d47ad0cc86f9569fbd8",
+      "sourceSha256": "6f7b3e1ea3655e5b6142eb30a754d2fb309713b05a18f283f7e179eb8a3736b7",
+      "fit": {
+        "rms": 1.7,
+        "max": 3.63,
+        "reach": 329.5,
+        "coverage": 0.985
+      }
+    }
+  ]
+}
